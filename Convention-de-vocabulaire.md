@@ -12,6 +12,7 @@ Un *exercice* peut appartenir à plusieurs *banques*
 * *examen*
 
 > c'est la données d'une suite de *banques* qui consistueront l'*examen*, d'un *titre court*, d'un *en-tête*, d'une nombre de *copies* à générer et d'un système de *notation pour examen*
+
 * *copie*
 
 > c'est la donnée d'une ensemble d'*exercices* issue d'un *examen*, d'un *élève*, d'un ensemble de *cases cochées*, d'une *note* calculée à partir des système de notation de l'*examen*
