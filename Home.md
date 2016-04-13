@@ -18,3 +18,4 @@
 ### amélioration du code
 * réduire le nombre de classes dans la base de données (semble pas optimal)
 * tests unitaires
+* normaliser le nom des classes et autre en fonction de ce choix
