@@ -9,6 +9,7 @@
 	* faire une note pour chaque exo sur 1 (avec éventuellement négatif) puis un coef quand on fait un qcm
 	* pouvoir changer les coef après (pour ajuster les notes)
 * pouvoir ne pas afficher les notes directement (le temps de l'ajustement des notes): les élèves peuvent se connecter, mais ils n'ont pas accès à leur note tant que le prof n'a pas validé ("le prof n'a pas encore affiché les notes")
+* vérification du code tex: <https://vog.github.io/texcaller/>
 
 ### problèmes utilisateurs à corriger
 * faire revenir à la ligne le Nom/Prénom, pour que ça ne déborde pas à droite sur le pdf
